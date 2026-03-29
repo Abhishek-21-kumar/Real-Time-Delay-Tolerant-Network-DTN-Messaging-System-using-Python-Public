@@ -1,0 +1,1711 @@
+2026-03-29 01:25:15 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:15 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:15 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:15 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5010
+2026-03-29 01:25:15 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5011
+2026-03-29 01:25:15 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5012
+2026-03-29 01:25:16 | INFO    | Storage    | 📥 Stored message f4b84cca... (NodeA → NodeB)
+2026-03-29 01:25:16 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5011 (id=f4b84cca...)
+2026-03-29 01:25:16 | DEBUG   | Server     | Connection from 127.0.0.1:51100
+2026-03-29 01:25:16 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeB (id=f4b84cca...)
+2026-03-29 01:25:16 | INFO    | Test       | [NodeB] 📬 DELIVERED: Hello NodeB! Direct message.
+2026-03-29 01:25:16 | INFO    | Storage    | 📥 Stored message f4b84cca... (NodeA → NodeB)
+2026-03-29 01:25:16 | INFO    | Storage    | ✅ Message f4b84cca... marked as delivered.
+2026-03-29 01:25:16 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5010 (id=ack-f4b8...)
+2026-03-29 01:25:16 | DEBUG   | Server     | Connection from 127.0.0.1:51101
+2026-03-29 01:25:16 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5012 (id=ack-f4b8...)
+2026-03-29 01:25:16 | DEBUG   | Server     | Connection from 127.0.0.1:51102
+2026-03-29 01:25:16 | INFO    | Server     | 📨 Received ACK message from NodeB → NodeA (id=ack-f4b8...)
+2026-03-29 01:25:16 | INFO    | Server     | 📨 Received ACK message from NodeB → NodeA (id=ack-f4b8...)
+2026-03-29 01:25:16 | INFO    | Test       | [NodeA] ✅ ACK for f4b84cca...
+2026-03-29 01:25:16 | INFO    | Test       | [NodeC] ✅ ACK for f4b84cca...
+2026-03-29 01:25:16 | WARNING | Storage    | Message f4b84cca... not found for delivery mark.
+2026-03-29 01:25:16 | INFO    | Storage    | ✅ Message f4b84cca... marked as delivered.
+2026-03-29 01:25:17 | INFO    | Storage    | 📥 Stored message 6c2a4001... (NodeA → NodeC)
+2026-03-29 01:25:17 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5011 (id=6c2a4001...)
+2026-03-29 01:25:17 | DEBUG   | Server     | Connection from 127.0.0.1:51103
+2026-03-29 01:25:17 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=6c2a4001...)
+2026-03-29 01:25:17 | INFO    | Test       | [NodeB] 🔀 Relaying 6c2a4001... (not for me)
+2026-03-29 01:25:17 | INFO    | Storage    | 📥 Stored message 6c2a4001... (NodeA → NodeC)
+2026-03-29 01:25:17 | DEBUG   | Server     | Connection from 127.0.0.1:51104
+2026-03-29 01:25:17 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=6c2a4001...)
+2026-03-29 01:25:17 | INFO    | Test       | [NodeA] Duplicate ignored: 6c2a4001
+2026-03-29 01:25:17 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5010 (id=6c2a4001...)
+2026-03-29 01:25:17 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5012 (id=6c2a4001...)
+2026-03-29 01:25:17 | DEBUG   | Server     | Connection from 127.0.0.1:51105
+2026-03-29 01:25:17 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=6c2a4001...)
+2026-03-29 01:25:17 | INFO    | Test       | [NodeC] 📬 DELIVERED: Hello NodeC! Multi-hop test!
+2026-03-29 01:25:17 | INFO    | Storage    | 📥 Stored message 6c2a4001... (NodeA → NodeC)
+2026-03-29 01:25:17 | INFO    | Storage    | ✅ Message 6c2a4001... marked as delivered.
+2026-03-29 01:25:17 | DEBUG   | Server     | Connection from 127.0.0.1:51106
+2026-03-29 01:25:17 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5011 (id=ack-6c2a...)
+2026-03-29 01:25:17 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-6c2a...)
+2026-03-29 01:25:17 | INFO    | Test       | [NodeB] ✅ ACK for 6c2a4001...
+2026-03-29 01:25:17 | INFO    | Storage    | ✅ Message 6c2a4001... marked as delivered.
+2026-03-29 01:25:19 | DEBUG   | Server     | Connection from 127.0.0.1:65355
+2026-03-29 01:25:19 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5011 (id=6c2a4001...)
+2026-03-29 01:25:19 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=6c2a4001...)
+2026-03-29 01:25:19 | INFO    | Test       | [NodeB] Duplicate ignored: 6c2a4001
+2026-03-29 01:25:21 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:25:21 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:25:21 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:25:34 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:34 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:34 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:34 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5010
+2026-03-29 01:25:34 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5011
+2026-03-29 01:25:34 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5012
+2026-03-29 01:25:45 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:45 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:45 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:25:45 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5010
+2026-03-29 01:25:45 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5011
+2026-03-29 01:25:45 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5012
+2026-03-29 01:25:46 | INFO    | Storage    | 📥 Stored message 63eb63cf... (NodeA → NodeB)
+2026-03-29 01:25:46 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5011 (id=63eb63cf...)
+2026-03-29 01:25:46 | DEBUG   | Server     | Connection from 127.0.0.1:55902
+2026-03-29 01:25:46 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeB (id=63eb63cf...)
+2026-03-29 01:25:46 | INFO    | Test       | [NodeB] 📬 DELIVERED: Hello NodeB! Direct message.
+2026-03-29 01:25:46 | INFO    | Storage    | 📥 Stored message 63eb63cf... (NodeA → NodeB)
+2026-03-29 01:25:46 | INFO    | Storage    | ✅ Message 63eb63cf... marked as delivered.
+2026-03-29 01:25:46 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5010 (id=ack-63eb...)
+2026-03-29 01:25:46 | DEBUG   | Server     | Connection from 127.0.0.1:55903
+2026-03-29 01:25:46 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5012 (id=ack-63eb...)
+2026-03-29 01:25:46 | DEBUG   | Server     | Connection from 127.0.0.1:55904
+2026-03-29 01:25:46 | INFO    | Server     | 📨 Received ACK message from NodeB → NodeA (id=ack-63eb...)
+2026-03-29 01:25:46 | INFO    | Server     | 📨 Received ACK message from NodeB → NodeA (id=ack-63eb...)
+2026-03-29 01:25:46 | INFO    | Test       | [NodeA] ✅ ACK for 63eb63cf...
+2026-03-29 01:25:46 | INFO    | Test       | [NodeC] ✅ ACK for 63eb63cf...
+2026-03-29 01:25:46 | WARNING | Storage    | Message 63eb63cf... not found for delivery mark.
+2026-03-29 01:25:46 | INFO    | Storage    | ✅ Message 63eb63cf... marked as delivered.
+2026-03-29 01:25:47 | INFO    | Storage    | 📥 Stored message 9e05e69f... (NodeA → NodeC)
+2026-03-29 01:25:47 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5011 (id=9e05e69f...)
+2026-03-29 01:25:47 | DEBUG   | Server     | Connection from 127.0.0.1:56633
+2026-03-29 01:25:47 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=9e05e69f...)
+2026-03-29 01:25:47 | INFO    | Test       | [NodeB] 🔀 Relaying 9e05e69f... (not for me)
+2026-03-29 01:25:47 | INFO    | Storage    | 📥 Stored message 9e05e69f... (NodeA → NodeC)
+2026-03-29 01:25:47 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5010 (id=9e05e69f...)
+2026-03-29 01:25:47 | DEBUG   | Server     | Connection from 127.0.0.1:56634
+2026-03-29 01:25:47 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5012 (id=9e05e69f...)
+2026-03-29 01:25:47 | DEBUG   | Server     | Connection from 127.0.0.1:56635
+2026-03-29 01:25:47 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=9e05e69f...)
+2026-03-29 01:25:47 | INFO    | Test       | [NodeA] Duplicate ignored: 9e05e69f
+2026-03-29 01:25:47 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=9e05e69f...)
+2026-03-29 01:25:47 | INFO    | Test       | [NodeC] 📬 DELIVERED: Hello NodeC! Multi-hop test!
+2026-03-29 01:25:47 | INFO    | Storage    | 📥 Stored message 9e05e69f... (NodeA → NodeC)
+2026-03-29 01:25:47 | INFO    | Storage    | ✅ Message 9e05e69f... marked as delivered.
+2026-03-29 01:25:47 | DEBUG   | Server     | Connection from 127.0.0.1:56636
+2026-03-29 01:25:47 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5011 (id=ack-9e05...)
+2026-03-29 01:25:47 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-9e05...)
+2026-03-29 01:25:47 | INFO    | Test       | [NodeB] ✅ ACK for 9e05e69f...
+2026-03-29 01:25:47 | INFO    | Storage    | ✅ Message 9e05e69f... marked as delivered.
+2026-03-29 01:25:49 | DEBUG   | Server     | Connection from 127.0.0.1:62052
+2026-03-29 01:25:49 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5011 (id=9e05e69f...)
+2026-03-29 01:25:49 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=9e05e69f...)
+2026-03-29 01:25:49 | INFO    | Test       | [NodeB] Duplicate ignored: 9e05e69f
+2026-03-29 01:25:51 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:25:51 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:25:51 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:26:47 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:26:47 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:26:47 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5031
+2026-03-29 01:26:47 | INFO    | Server     | 🟢 TCP server started on 127.0.0.1:5032
+2026-03-29 01:26:48 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5031 (id=1b1f9abf...)
+2026-03-29 01:26:48 | DEBUG   | Server     | Connection from 127.0.0.1:56468
+2026-03-29 01:26:48 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeB (id=1b1f9abf...)
+2026-03-29 01:26:48 | INFO    | Storage    | 📥 Stored message 1b1f9abf... (NodeA → NodeB)
+2026-03-29 01:26:48 | INFO    | Storage    | ✅ Message 1b1f9abf... marked as delivered.
+2026-03-29 01:26:49 | DEBUG   | Server     | Connection from 127.0.0.1:63363
+2026-03-29 01:26:49 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5031 (id=882fa2ac...)
+2026-03-29 01:26:49 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=882fa2ac...)
+2026-03-29 01:26:49 | INFO    | Storage    | 📥 Stored message 882fa2ac... (NodeA → NodeC)
+2026-03-29 01:26:49 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5032 (id=882fa2ac...)
+2026-03-29 01:26:49 | DEBUG   | Server     | Connection from 127.0.0.1:63364
+2026-03-29 01:26:49 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=882fa2ac...)
+2026-03-29 01:26:49 | INFO    | Storage    | 📥 Stored message 882fa2ac... (NodeA → NodeC)
+2026-03-29 01:26:49 | INFO    | Storage    | ✅ Message 882fa2ac... marked as delivered.
+2026-03-29 01:26:51 | DEBUG   | Server     | Connection from 127.0.0.1:51381
+2026-03-29 01:26:51 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5031 (id=882fa2ac...)
+2026-03-29 01:26:51 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=882fa2ac...)
+2026-03-29 01:26:52 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:26:52 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 01:43:05 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:43:05 | INFO    | Node       | =======================================================
+2026-03-29 01:43:05 | INFO    | Node       |   DTN Node 'NodeA' starting...
+2026-03-29 01:43:05 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5000
+2026-03-29 01:43:05 | INFO    | Node       | =======================================================
+2026-03-29 01:43:05 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5000
+2026-03-29 01:43:05 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6001, interval 5s)
+2026-03-29 01:43:05 | DEBUG   | Discovery  | Listening for beacons on UDP port 6001
+2026-03-29 01:43:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:29 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:43:29 | INFO    | Node       | =======================================================
+2026-03-29 01:43:29 | INFO    | Node       |   DTN Node 'NodeB' starting...
+2026-03-29 01:43:29 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5002
+2026-03-29 01:43:29 | INFO    | Node       | =======================================================
+2026-03-29 01:43:29 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5002
+2026-03-29 01:43:29 | DEBUG   | Discovery  | Listening for beacons on UDP port 6002
+2026-03-29 01:43:29 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6002, interval 5s)
+2026-03-29 01:43:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:43:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:43:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:43:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:43:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:47 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:43:47 | INFO    | Node       | =======================================================
+2026-03-29 01:43:47 | INFO    | Node       |   DTN Node 'NodeC' starting...
+2026-03-29 01:43:47 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5004
+2026-03-29 01:43:47 | INFO    | Node       | =======================================================
+2026-03-29 01:43:47 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5004
+2026-03-29 01:43:47 | DEBUG   | Discovery  | Listening for beacons on UDP port 6003
+2026-03-29 01:43:47 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6003, interval 5s)
+2026-03-29 01:43:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:43:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:43:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:43:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:43:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:43:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:43:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:44:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:44:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:44:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:45:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:45:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:46:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:46:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:40 | INFO    | Storage    | Loaded 0 pending, 0 delivered messages from disk.
+2026-03-29 01:47:40 | INFO    | Node       | =======================================================
+2026-03-29 01:47:40 | INFO    | Node       |   DTN Node 'NodeA' starting...
+2026-03-29 01:47:40 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5000
+2026-03-29 01:47:40 | INFO    | Node       | =======================================================
+2026-03-29 01:47:40 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5000
+2026-03-29 01:47:40 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6001, interval 5s)
+2026-03-29 01:47:40 | DEBUG   | Discovery  | Listening for beacons on UDP port 6001
+2026-03-29 01:47:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:47:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:47:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:47:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:47:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:47:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:47:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:35 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 01:48:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:48:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:48:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:48:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:49:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:49:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:49:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:50:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:50:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:50:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:09 | INFO    | Discovery  | ➕ Manually added peer: NodeA (127.0.0.1:5000)
+2026-03-29 01:51:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:29 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 01:51:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:51:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:51:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:51:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:02 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 01:52:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:42 | INFO    | Node       | 📝 New message → NodeC: Hello from A to C (id=95386e02...)
+2026-03-29 01:52:42 | INFO    | Storage    | 📥 Stored message 95386e02... (NodeA → NodeC)
+2026-03-29 01:52:42 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:52:42 | DEBUG   | Server     | Connection from 127.0.0.1:55125
+2026-03-29 01:52:42 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:52:42 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:52:42 | INFO    | Node       | 🔀 Relaying message 95386e02... (NodeA → NodeC) — not for this node.
+2026-03-29 01:52:42 | INFO    | Storage    | 📥 Stored message 95386e02... (NodeA → NodeC)
+2026-03-29 01:52:42 | DEBUG   | Client     | Send attempt 1/3 to 127.0.0.1:5004
+2026-03-29 01:52:42 | DEBUG   | Server     | Connection from 127.0.0.1:55126
+2026-03-29 01:52:42 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5004 (id=95386e02...)
+2026-03-29 01:52:42 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:52:42 | INFO    | Node       | 📤 Forwarded directly to NodeC
+2026-03-29 01:52:42 | INFO    | Node       | 📬 MESSAGE DELIVERED: NodeA → NodeC: Hello from A to C
+2026-03-29 01:52:42 | INFO    | Storage    | 📥 Stored message 95386e02... (NodeA → NodeC)
+2026-03-29 01:52:42 | INFO    | Storage    | ✅ Message 95386e02... marked as delivered.
+2026-03-29 01:52:42 | DEBUG   | Server     | Connection from 127.0.0.1:55127
+2026-03-29 01:52:42 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5004 (id=ack-9538...)
+2026-03-29 01:52:42 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-9538...)
+2026-03-29 01:52:42 | INFO    | Node       | ✅ ACK received for message 95386e02...
+2026-03-29 01:52:42 | DEBUG   | Storage    | Message 95386e02... already delivered.
+2026-03-29 01:52:42 | DEBUG   | Server     | Connection from 127.0.0.1:55128
+2026-03-29 01:52:42 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5002 (id=ack-9538...)
+2026-03-29 01:52:42 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-9538...)
+2026-03-29 01:52:42 | INFO    | Node       | ✅ ACK received for message 95386e02...
+2026-03-29 01:52:42 | INFO    | Storage    | ✅ Message 95386e02... marked as delivered.
+2026-03-29 01:52:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:50 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:52:50 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:52:50 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:52:50 | DEBUG   | Server     | Connection from 127.0.0.1:54277
+2026-03-29 01:52:50 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:52:50 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:52:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:52:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:52:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:52:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:00 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:53:00 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:53:00 | DEBUG   | Server     | Connection from 127.0.0.1:54167
+2026-03-29 01:53:00 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:53:00 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:53:00 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:53:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:10 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:53:10 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:53:10 | DEBUG   | Server     | Connection from 127.0.0.1:60948
+2026-03-29 01:53:10 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:53:10 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:53:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:20 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:53:20 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:53:20 | DEBUG   | Server     | Connection from 127.0.0.1:62535
+2026-03-29 01:53:20 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:53:20 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:53:20 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:53:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:30 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:53:30 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:53:30 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:53:30 | DEBUG   | Server     | Connection from 127.0.0.1:53749
+2026-03-29 01:53:30 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:53:30 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:53:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:40 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:53:40 | DEBUG   | Server     | Connection from 127.0.0.1:52285
+2026-03-29 01:53:40 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:53:40 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:53:40 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:53:40 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:53:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:50 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:53:50 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:53:50 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:53:50 | DEBUG   | Server     | Connection from 127.0.0.1:61760
+2026-03-29 01:53:50 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:53:50 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:53:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:53:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:53:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:53:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:00 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:54:00 | DEBUG   | Server     | Connection from 127.0.0.1:62600
+2026-03-29 01:54:00 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:54:00 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:54:00 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:54:00 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:54:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:10 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:54:10 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:54:10 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:54:10 | DEBUG   | Server     | Connection from 127.0.0.1:60893
+2026-03-29 01:54:10 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:54:10 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:54:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:20 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:54:20 | DEBUG   | Server     | Connection from 127.0.0.1:52636
+2026-03-29 01:54:20 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:54:20 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:54:20 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:54:20 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:54:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:30 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:54:30 | DEBUG   | Server     | Connection from 127.0.0.1:65133
+2026-03-29 01:54:30 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:54:30 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:54:30 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:54:30 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:54:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:40 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:54:40 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:54:40 | DEBUG   | Server     | Connection from 127.0.0.1:50033
+2026-03-29 01:54:40 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:54:40 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:54:40 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:54:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:50 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:54:50 | DEBUG   | Server     | Connection from 127.0.0.1:51954
+2026-03-29 01:54:50 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:54:50 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:54:50 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:54:50 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:54:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:54:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:54:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:54:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:00 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:55:00 | DEBUG   | Server     | Connection from 127.0.0.1:52771
+2026-03-29 01:55:00 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:55:00 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:55:00 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:55:00 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:55:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:10 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:55:10 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:55:10 | DEBUG   | Server     | Connection from 127.0.0.1:61241
+2026-03-29 01:55:10 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+om NodeA → NodeC (id=95386e02...)
+2026-03-29 01:55:10 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:55:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:20 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:55:20 | DEBUG   | Server     | Connection from 127.0.0.1:52429
+(id=95386e02...)
+2026-03-29 01:55:20 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:55:20 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:55:20 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:55:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:30 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:55:30 | DEBUG   | Server     | Connection from 127.0.0.1:53463
+2026-03-29 01:55:30 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:55:30 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+om NodeA → NodeC (id=95386e02...)
+2026-03-29 01:55:30 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:55:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:40 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:55:40 | DEBUG   | Server     | Connection from 127.0.0.1:55980
+2026-03-29 01:55:40 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:55:40 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:55:40 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:55:40 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:55:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:50 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:55:50 | DEBUG   | Server     | Connection from 127.0.0.1:53917
+2026-03-29 01:55:50 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:55:50 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:55:50 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:55:50 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:55:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:55:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:55:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:55:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:00 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:56:00 | DEBUG   | Server     | Connection from 127.0.0.1:60362
+2026-03-29 01:56:00 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:56:00 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:56:00 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:56:00 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:56:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:10 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:56:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:10 | DEBUG   | Server     | Connection from 127.0.0.1:54853
+2026-03-29 01:56:10 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:56:10 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:56:10 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:56:10 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:56:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:20 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:56:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:20 | DEBUG   | Server     | Connection from 127.0.0.1:53554
+2026-03-29 01:56:20 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:56:20 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:56:20 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:56:20 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:56:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:30 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:56:30 | DEBUG   | Server     | Connection from 127.0.0.1:57746
+2026-03-29 01:56:30 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:56:30 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:56:30 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:56:30 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:56:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:40 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:56:40 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:56:40 | DEBUG   | Server     | Connection from 127.0.0.1:55690
+2026-03-29 01:56:40 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:56:40 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:56:40 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:56:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:50 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:56:50 | DEBUG   | Server     | Connection from 127.0.0.1:62028
+2026-03-29 01:56:50 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:56:50 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:56:50 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:56:50 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:56:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:56:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:56:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:56:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:00 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:57:00 | DEBUG   | Server     | Connection from 127.0.0.1:54081
+2026-03-29 01:57:00 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:57:00 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:57:00 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:57:00 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:57:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:10 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:57:10 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:57:10 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:57:10 | DEBUG   | Server     | Connection from 127.0.0.1:58496
+2026-03-29 01:57:10 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:57:10 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:57:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:20 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:57:20 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:57:20 | DEBUG   | Server     | Connection from 127.0.0.1:55257
+2026-03-29 01:57:20 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:57:20 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:57:20 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:57:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:30 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:57:30 | DEBUG   | Server     | Connection from 127.0.0.1:49378
+2026-03-29 01:57:30 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:57:30 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:57:30 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:57:30 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:57:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:40 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:57:40 | DEBUG   | Server     | Connection from 127.0.0.1:61990
+2026-03-29 01:57:40 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:57:40 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:57:40 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:57:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:50 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:57:50 | DEBUG   | Server     | Connection from 127.0.0.1:64494
+2026-03-29 01:57:50 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:57:50 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:57:50 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:57:50 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:57:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:57:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:57:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:57:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:58:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:58:00 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:58:00 | DEBUG   | Server     | Connection from 127.0.0.1:52761
+(id=95386e02...)
+2026-03-29 01:58:00 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:58:00 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:58:00 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:58:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:58:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:58:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:58:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 01:58:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 01:58:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 01:58:10 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 01:58:10 | DEBUG   | Server     | Connection from 127.0.0.1:55656
+2026-03-29 01:58:10 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=95386e02...)
+2026-03-29 01:58:10 | DEBUG   | Node       | Duplicate message 95386e02... ignored.
+2026-03-29 01:58:10 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=95386e02...)
+2026-03-29 01:58:10 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 01:58:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:10:55 | INFO    | Storage    | Loaded 0 pending, 1 delivered messages from disk.
+2026-03-29 02:10:55 | INFO    | Node       | =======================================================
+2026-03-29 02:10:55 | INFO    | Node       |   DTN Node 'NodeA' starting...
+2026-03-29 02:10:55 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5000
+2026-03-29 02:10:55 | INFO    | Node       | =======================================================
+2026-03-29 02:10:55 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:10:55 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5000
+2026-03-29 02:10:55 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6001, interval 5s)
+2026-03-29 02:10:55 | DEBUG   | Discovery  | Listening for beacons on UDP port 6001
+2026-03-29 02:10:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:14 | INFO    | Storage    | Loaded 0 pending, 1 delivered messages from disk.
+2026-03-29 02:11:14 | INFO    | Node       | =======================================================
+2026-03-29 02:11:14 | INFO    | Node       |   DTN Node 'NodeB' starting...
+2026-03-29 02:11:14 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5002
+2026-03-29 02:11:14 | INFO    | Node       | =======================================================
+2026-03-29 02:11:14 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:11:14 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5002
+2026-03-29 02:11:14 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6002, interval 5s)
+2026-03-29 02:11:14 | DEBUG   | Discovery  | Listening for beacons on UDP port 6002
+2026-03-29 02:11:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:25 | INFO    | Storage    | Loaded 0 pending, 1 delivered messages from disk.
+2026-03-29 02:11:25 | INFO    | Node       | =======================================================
+2026-03-29 02:11:25 | INFO    | Node       |   DTN Node 'NodeC' starting...
+2026-03-29 02:11:25 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5004
+2026-03-29 02:11:25 | INFO    | Node       | =======================================================
+2026-03-29 02:11:25 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:11:25 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5004
+2026-03-29 02:11:25 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6003, interval 5s)
+2026-03-29 02:11:25 | DEBUG   | Discovery  | Listening for beacons on UDP port 6003
+2026-03-29 02:11:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:11:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:11:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:11:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:11:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:11:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:11:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:11:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:11:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:11:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:15 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:12:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:38 | INFO    | Discovery  | ➕ Manually added peer: NodeA (127.0.0.1:5000)
+2026-03-29 02:12:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:12:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:12:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:12:59 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:13:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:48 | INFO    | Node       | 📝 New message → NodeC: ABhisekkkkkk (id=652b5c90...)
+2026-03-29 02:13:48 | INFO    | Storage    | 📥 Stored message 652b5c90... (NodeA → NodeC)
+2026-03-29 02:13:48 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:13:48 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:13:48 | DEBUG   | Server     | Connection from 127.0.0.1:56396
+2026-03-29 02:13:48 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:13:48 | INFO    | Node       | 🔀 Relaying message 652b5c90... (NodeA → NodeC) — not for this node.
+2026-03-29 02:13:48 | INFO    | Storage    | 📥 Stored message 652b5c90... (NodeA → NodeC)
+2026-03-29 02:13:48 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:13:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:54 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:13:54 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:13:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:13:55 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:13:55 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:13:55 | DEBUG   | Server     | Connection from 127.0.0.1:56661
+2026-03-29 02:13:55 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:13:55 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:13:55 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:13:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:13:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:13:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:04 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:04 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:14:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:05 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:05 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:14:05 | DEBUG   | Server     | Connection from 127.0.0.1:63931
+2026-03-29 02:14:05 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:14:05 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:14:05 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:14:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:14 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:14 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:14:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:15 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:15 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:14:15 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:14:15 | DEBUG   | Server     | Connection from 127.0.0.1:53580
+2026-03-29 02:14:15 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:14:15 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:14:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:24 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:24 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:14:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:25 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:25 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:14:25 | DEBUG   | Server     | Connection from 127.0.0.1:63125
+2026-03-29 02:14:25 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:14:25 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:14:25 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:14:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:34 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:34 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:14:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:35 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:35 | DEBUG   | Server     | Connection from 127.0.0.1:61601
+2026-03-29 02:14:35 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:14:35 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:14:35 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:14:35 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:14:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:44 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:44 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:14:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:45 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:45 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:14:45 | DEBUG   | Server     | Connection from 127.0.0.1:55631
+2026-03-29 02:14:45 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:14:45 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:14:45 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:14:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:54 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:54 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:14:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:14:55 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:14:55 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:14:55 | DEBUG   | Server     | Connection from 127.0.0.1:57892
+2026-03-29 02:14:55 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:14:55 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:14:55 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:14:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:14:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:14:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:04 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:04 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:15:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:05 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:05 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:15:05 | DEBUG   | Server     | Connection from 127.0.0.1:62540
+2026-03-29 02:15:05 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:15:05 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:15:05 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:15:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:14 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:14 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:15:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:15 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:15 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:15:15 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:15:15 | DEBUG   | Server     | Connection from 127.0.0.1:65390
+2026-03-29 02:15:15 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:15:15 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:15:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:24 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:24 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:15:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:25 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:25 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:15:25 | DEBUG   | Server     | Connection from 127.0.0.1:60276
+2026-03-29 02:15:25 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:15:25 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:15:25 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:15:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:34 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:34 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:15:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:35 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:35 | DEBUG   | Server     | Connection from 127.0.0.1:53741
+2026-03-29 02:15:35 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:15:35 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:15:35 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:15:35 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:15:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:44 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:44 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:15:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:45 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:45 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:15:45 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:15:45 | DEBUG   | Server     | Connection from 127.0.0.1:56495
+2026-03-29 02:15:45 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:15:45 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:15:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:54 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:54 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:15:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:15:55 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:15:55 | DEBUG   | Server     | Connection from 127.0.0.1:50600
+(id=652b5c90...)
+2026-03-29 02:15:55 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:15:55 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:15:55 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:15:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:15:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:15:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:03 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:16:04 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:04 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:16:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:05 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:05 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:16:05 | DEBUG   | Server     | Connection from 127.0.0.1:55925
+2026-03-29 02:16:05 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:16:05 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:16:05 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:16:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:14 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:14 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:16:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:15 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:15 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:16:15 | DEBUG   | Server     | Connection from 127.0.0.1:54775
+2026-03-29 02:16:15 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:16:15 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:16:15 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:16:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:19 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:24 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:24 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:16:24 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:25 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:25 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:16:25 | DEBUG   | Server     | Connection from 127.0.0.1:58192
+2026-03-29 02:16:25 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:16:25 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:16:25 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:16:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:29 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:34 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:34 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:16:34 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:35 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:35 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:16:35 | DEBUG   | Server     | Connection from 127.0.0.1:57722
+2026-03-29 02:16:35 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:16:35 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:16:35 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:16:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:39 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:44 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:44 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:16:44 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:45 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:45 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:16:45 | DEBUG   | Server     | Connection from 127.0.0.1:56787
+2026-03-29 02:16:45 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:16:45 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:16:45 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:16:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:49 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:54 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:54 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:16:54 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:16:55 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:16:55 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:16:55 | DEBUG   | Server     | Connection from 127.0.0.1:60057
+2026-03-29 02:16:55 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:16:55 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:16:55 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:16:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:16:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:16:59 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:04 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:04 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:17:04 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:05 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:05 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:17:05 | DEBUG   | Server     | Connection from 127.0.0.1:63877
+2026-03-29 02:17:05 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:17:05 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:17:05 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:17:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:09 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:14 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:14 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:17:14 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:15 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 02:17:15 | INFO    | Discovery  | 🔍 Discovery stopped.
+2026-03-29 02:17:15 | INFO    | Node       | Node shut down complete.
+2026-03-29 02:17:15 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:17 | WARNING | Client     | ❌ Connection refused by 127.0.0.1:5002
+2026-03-29 02:17:17 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:17:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:27 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:29 | WARNING | Client     | ❌ Connection refused by 127.0.0.1:5002
+2026-03-29 02:17:29 | DEBUG   | Node       | No peers available to forward 652b5c90... — stored for later.
+2026-03-29 02:17:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:35 | INFO    | Storage    | Loaded 1 pending, 1 delivered messages from disk.
+2026-03-29 02:17:35 | INFO    | Node       | =======================================================
+2026-03-29 02:17:35 | INFO    | Node       |   DTN Node 'NodeB' starting...
+2026-03-29 02:17:35 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5002
+2026-03-29 02:17:35 | INFO    | Node       | =======================================================
+2026-03-29 02:17:35 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:17:35 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:17:35 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:17:35 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5002
+2026-03-29 02:17:35 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6002, interval 5s)
+2026-03-29 02:17:35 | DEBUG   | Discovery  | Listening for beacons on UDP port 6002
+2026-03-29 02:17:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:39 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:39 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:17:39 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:17:39 | DEBUG   | Server     | Connection from 127.0.0.1:56754
+2026-03-29 02:17:39 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:17:39 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:17:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:45 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:45 | DEBUG   | Client     | Send attempt 1/3 to 127.0.0.1:5004
+2026-03-29 02:17:45 | DEBUG   | Server     | Connection from 127.0.0.1:60998
+2026-03-29 02:17:45 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5004 (id=652b5c90...)
+2026-03-29 02:17:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:45 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:17:45 | INFO    | Node       | 📬 MESSAGE DELIVERED: NodeA → NodeC: ABhisekkkkkk
+2026-03-29 02:17:45 | INFO    | Storage    | 📥 Stored message 652b5c90... (NodeA → NodeC)
+2026-03-29 02:17:45 | INFO    | Storage    | ✅ Message 652b5c90... marked as delivered.
+2026-03-29 02:17:45 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5004 (id=ack-652b...)
+2026-03-29 02:17:45 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5002 (id=ack-652b...)
+2026-03-29 02:17:45 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-652b...)
+2026-03-29 02:17:45 | INFO    | Node       | ✅ ACK received for message 652b5c90...
+2026-03-29 02:17:45 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-652b...)
+2026-03-29 02:17:45 | INFO    | Node       | ✅ ACK received for message 652b5c90...
+2026-03-29 02:17:45 | DEBUG   | Storage    | Message 652b5c90... already delivered.
+2026-03-29 02:17:45 | INFO    | Storage    | ✅ Message 652b5c90... marked as delivered.
+2026-03-29 02:17:45 | DEBUG   | Server     | Connection from 127.0.0.1:61002
+2026-03-29 02:17:45 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-652b...)
+2026-03-29 02:17:45 | INFO    | Node       | ✅ ACK received for message 652b5c90...
+2026-03-29 02:17:45 | DEBUG   | Storage    | Message 652b5c90... already delivered.
+2026-03-29 02:17:45 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5004 (id=ack-652b...)
+2026-03-29 02:17:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:49 | DEBUG   | Node       | ⏰ Forwarding sweep: 1 pending message(s)
+2026-03-29 02:17:49 | DEBUG   | Server     | Connection from 127.0.0.1:62922
+2026-03-29 02:17:49 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5002 (id=652b5c90...)
+2026-03-29 02:17:49 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=652b5c90...)
+2026-03-29 02:17:49 | DEBUG   | Node       | Duplicate message 652b5c90... ignored.
+2026-03-29 02:17:49 | INFO    | Node       | 📤 Forwarded to 1 peer(s)
+2026-03-29 02:17:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:17:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:17:53 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 02:17:53 | INFO    | Discovery  | 🔍 Discovery stopped.
+2026-03-29 02:17:53 | INFO    | Node       | Node shut down complete.
+2026-03-29 02:17:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:17:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:03 | INFO    | Storage    | Loaded 0 pending, 2 delivered messages from disk.
+2026-03-29 02:18:03 | INFO    | Node       | =======================================================
+2026-03-29 02:18:03 | INFO    | Node       |   DTN Node 'NodeA' starting...
+2026-03-29 02:18:03 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5000
+2026-03-29 02:18:03 | INFO    | Node       | =======================================================
+2026-03-29 02:18:03 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:18:03 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:18:03 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:18:03 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5000
+2026-03-29 02:18:03 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:03 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6001, interval 5s)
+2026-03-29 02:18:03 | DEBUG   | Discovery  | Listening for beacons on UDP port 6001
+2026-03-29 02:18:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:08 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:13 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:18 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:23 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:28 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:29 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:18:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:33 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:38 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:43 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:48 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:53 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:18:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:18:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:18:56 | INFO    | Discovery  | ➕ Manually added peer: NodeA (127.0.0.1:5000)
+2026-03-29 02:18:58 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:03 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:08 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:09 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:19:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:13 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:18 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:23 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:28 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:33 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:38 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:41 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 02:19:41 | INFO    | Discovery  | 🔍 Discovery stopped.
+2026-03-29 02:19:41 | INFO    | Node       | Node shut down complete.
+2026-03-29 02:19:43 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:48 | INFO    | Storage    | Loaded 0 pending, 2 delivered messages from disk.
+2026-03-29 02:19:48 | INFO    | Node       | =======================================================
+2026-03-29 02:19:48 | INFO    | Node       |   DTN Node 'NodeC' starting...
+2026-03-29 02:19:48 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5004
+2026-03-29 02:19:48 | INFO    | Node       | =======================================================
+2026-03-29 02:19:48 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:19:48 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:19:48 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:19:48 | INFO    | Discovery  | ➕ Manually added peer: NodeA (127.0.0.1:5000)
+2026-03-29 02:19:48 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:19:48 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5004
+2026-03-29 02:19:48 | DEBUG   | Discovery  | Listening for beacons on UDP port 6003
+2026-03-29 02:19:48 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6003, interval 5s)
+2026-03-29 02:19:48 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:48 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:53 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:53 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:19:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:19:58 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:19:58 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:00 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:20:02 | INFO    | Server     | 🔴 TCP server stopped.
+2026-03-29 02:20:02 | INFO    | Discovery  | 🔍 Discovery stopped.
+2026-03-29 02:20:02 | INFO    | Node       | Node shut down complete.
+2026-03-29 02:20:03 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:07 | INFO    | Storage    | Loaded 0 pending, 2 delivered messages from disk.
+2026-03-29 02:20:07 | INFO    | Node       | =======================================================
+2026-03-29 02:20:07 | INFO    | Node       |   DTN Node 'NodeC' starting...
+2026-03-29 02:20:07 | INFO    | Node       |   IP: 192.168.1.9  |  TCP Port: 5004
+2026-03-29 02:20:07 | INFO    | Node       | =======================================================
+2026-03-29 02:20:07 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:20:07 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:20:07 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:20:07 | INFO    | Discovery  | ➕ Manually added peer: NodeA (127.0.0.1:5000)
+2026-03-29 02:20:07 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:20:07 | INFO    | Discovery  | ➕ Manually added peer: NodeC (127.0.0.1:5004)
+2026-03-29 02:20:07 | INFO    | Server     | 🟢 TCP server started on 0.0.0.0:5004
+2026-03-29 02:20:07 | DEBUG   | Discovery  | Listening for beacons on UDP port 6003
+2026-03-29 02:20:07 | INFO    | Discovery  | 🔍 Discovery started (UDP port 6003, interval 5s)
+2026-03-29 02:20:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:08 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:13 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:18 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:23 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:23 | INFO    | Discovery  | ➕ Manually added peer: NodeB (127.0.0.1:5002)
+2026-03-29 02:20:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:28 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:33 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:38 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:43 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:47 | INFO    | Node       | 📝 New message → NodeC: Hello from A to C (id=5305836d...)
+2026-03-29 02:20:47 | INFO    | Storage    | 📥 Stored message 5305836d... (NodeA → NodeC)
+2026-03-29 02:20:47 | DEBUG   | Client     | Send attempt 1/3 to 127.0.0.1:5004
+2026-03-29 02:20:47 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5004 (id=5305836d...)
+2026-03-29 02:20:47 | INFO    | Node       | 📤 Forwarded directly to NodeC
+2026-03-29 02:20:47 | DEBUG   | Server     | Connection from 127.0.0.1:65509
+2026-03-29 02:20:47 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=5305836d...)
+2026-03-29 02:20:47 | INFO    | Node       | 📬 MESSAGE DELIVERED: NodeA → NodeC: Hello from A to C
+2026-03-29 02:20:47 | INFO    | Storage    | 📥 Stored message 5305836d... (NodeA → NodeC)
+2026-03-29 02:20:47 | INFO    | Storage    | ✅ Message 5305836d... marked as delivered.
+2026-03-29 02:20:47 | DEBUG   | Server     | Connection from 127.0.0.1:65510
+2026-03-29 02:20:47 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5000 (id=ack-5305...)
+2026-03-29 02:20:47 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-5305...)
+2026-03-29 02:20:47 | INFO    | Node       | ✅ ACK received for message 5305836d...
+2026-03-29 02:20:47 | INFO    | Storage    | ✅ Message 5305836d... marked as delivered.
+2026-03-29 02:20:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:48 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:53 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:20:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:20:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:20:58 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:03 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:08 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:13 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:18 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:23 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:28 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:33 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:38 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:43 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:48 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:53 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:21:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:21:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:21:58 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:03 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:08 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:13 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:18 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:23 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:28 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:33 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:38 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:43 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:48 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:53 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:22:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:22:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:22:58 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:03 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:07 | INFO    | Node       | 📝 New message → NodeC: Abhishek kumar (id=01c7fba8...)
+2026-03-29 02:23:07 | INFO    | Storage    | 📥 Stored message 01c7fba8... (NodeA → NodeC)
+2026-03-29 02:23:07 | DEBUG   | Client     | Send attempt 1/3 to 127.0.0.1:5004
+2026-03-29 02:23:07 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5004 (id=01c7fba8...)
+2026-03-29 02:23:07 | INFO    | Node       | 📤 Forwarded directly to NodeC
+2026-03-29 02:23:07 | DEBUG   | Server     | Connection from 127.0.0.1:61266
+2026-03-29 02:23:07 | INFO    | Server     | 📨 Received DATA message from NodeA → NodeC (id=01c7fba8...)
+2026-03-29 02:23:07 | INFO    | Node       | 📬 MESSAGE DELIVERED: NodeA → NodeC: Abhishek kumar
+2026-03-29 02:23:07 | INFO    | Storage    | 📥 Stored message 01c7fba8... (NodeA → NodeC)
+2026-03-29 02:23:07 | INFO    | Storage    | ✅ Message 01c7fba8... marked as delivered.
+2026-03-29 02:23:07 | DEBUG   | Server     | Connection from 127.0.0.1:61267
+2026-03-29 02:23:07 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5000 (id=ack-01c7...)
+2026-03-29 02:23:07 | INFO    | Server     | 📨 Received ACK message from NodeC → NodeA (id=ack-01c7...)
+2026-03-29 02:23:07 | INFO    | Node       | ✅ ACK received for message 01c7fba8...
+2026-03-29 02:23:07 | INFO    | Storage    | ✅ Message 01c7fba8... marked as delivered.
+2026-03-29 02:23:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:08 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:13 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:18 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:23 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:28 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:30 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:32 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:33 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:35 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:37 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:38 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:40 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:42 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:43 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:45 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:47 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:48 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:50 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:52 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:52 | INFO    | Node       | 📝 New message → NodeA: baby baby (id=6e71974e...)
+2026-03-29 02:23:52 | INFO    | Storage    | 📥 Stored message 6e71974e... (NodeC → NodeA)
+2026-03-29 02:23:52 | DEBUG   | Client     | Send attempt 1/3 to 127.0.0.1:5000
+2026-03-29 02:23:52 | INFO    | Client     | 📤 Sent DATA to 127.0.0.1:5000 (id=6e71974e...)
+2026-03-29 02:23:52 | INFO    | Node       | 📤 Forwarded directly to NodeA
+2026-03-29 02:23:52 | DEBUG   | Server     | Connection from 127.0.0.1:63977
+2026-03-29 02:23:52 | INFO    | Server     | 📨 Received DATA message from NodeC → NodeA (id=6e71974e...)
+2026-03-29 02:23:52 | INFO    | Node       | 📬 MESSAGE DELIVERED: NodeC → NodeA: baby baby
+2026-03-29 02:23:52 | INFO    | Storage    | 📥 Stored message 6e71974e... (NodeC → NodeA)
+2026-03-29 02:23:52 | INFO    | Storage    | ✅ Message 6e71974e... marked as delivered.
+2026-03-29 02:23:52 | INFO    | Client     | 📤 Sent ACK to 127.0.0.1:5004 (id=ack-6e71...)
+2026-03-29 02:23:52 | DEBUG   | Server     | Connection from 127.0.0.1:63978
+2026-03-29 02:23:52 | INFO    | Server     | 📨 Received ACK message from NodeA → NodeC (id=ack-6e71...)
+2026-03-29 02:23:52 | INFO    | Node       | ✅ ACK received for message 6e71974e...
+2026-03-29 02:23:52 | INFO    | Storage    | ✅ Message 6e71974e... marked as delivered.
+2026-03-29 02:23:53 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:23:55 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:23:57 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:23:58 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:24:00 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:24:02 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:24:03 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:24:05 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:24:07 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:24:08 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:24:10 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:24:12 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:24:13 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:24:15 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:24:17 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:24:18 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:24:20 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:24:22 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004
+2026-03-29 02:24:23 | DEBUG   | Discovery  | 📡 Beacon sent: NodeA @ 192.168.1.9:5000
+2026-03-29 02:24:25 | DEBUG   | Discovery  | 📡 Beacon sent: NodeB @ 192.168.1.9:5002
+2026-03-29 02:24:27 | DEBUG   | Discovery  | 📡 Beacon sent: NodeC @ 192.168.1.9:5004

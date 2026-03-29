@@ -1,0 +1,48 @@
+{
+    "node_name": "NodeC",
+    "tcp_port": 5004,
+    "discovery_port": 6003,
+    "known_peers": [
+        {
+            "name": "NodeB",
+            "ip": "127.0.0.1",
+            "port": 5002
+        },
+        {
+            "name": "NodeC",
+            "ip": "127.0.0.1",
+            "port": 5004
+        },
+        {
+            "name": "NodeB",
+            "ip": "127.0.0.1",
+            "port": 5002
+        },
+        {
+            "name": "NodeA",
+            "ip": "127.0.0.1",
+            "port": 5000
+        },
+        {
+            "name": "NodeC",
+            "ip": "127.0.0.1",
+            "port": 5004
+        },
+        {
+            "name": "NodeC",
+            "ip": "127.0.0.1",
+            "port": 5004
+        },
+        {
+            "name": "NodeB",
+            "ip": "127.0.0.1",
+            "port": 5002
+        }
+    ],
+    "enable_discovery": true,
+    "enable_delay_simulation": false,
+    "simulated_delay_sec": 2,
+    "message_ttl_sec": 3600,
+    "forward_interval_sec": 10,
+    "beacon_interval_sec": 5
+}

@@ -1,0 +1,6 @@
+# No external dependencies required.
+# This project uses only the Python standard library (Python 3.8+).
+#
+# Modules used:
+#   socket, threading, json, uuid, os, time, struct, argparse,
+#   logging, tkinter, queue, datetime, sys
